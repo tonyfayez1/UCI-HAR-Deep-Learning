@@ -1,0 +1,68 @@
+{
+  "Experiment": "Exp 3: Proposed CNN-LSTM",
+  "Params": 80454,
+  "Accuracy": 0.9002,
+  "Precision (Macro)": 0.9008,
+  "Recall (Macro)": 0.9022,
+  "Macro F1": 0.9003,
+  "per_class_f1": {
+    "Walking": 0.968,
+    "Walking Upstairs": 0.913,
+    "Walking Downstairs": 0.9374,
+    "Sitting": 0.7775,
+    "Standing": 0.8352,
+    "Laying": 0.9705
+  },
+  "confusion_matrix": [
+    [
+      469,
+      4,
+      23,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      446,
+      24,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      6,
+      412,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      22,
+      0,
+      360,
+      104,
+      4
+    ],
+    [
+      0,
+      1,
+      0,
+      75,
+      456,
+      0
+    ],
+    [
+      0,
+      27,
+      0,
+      0,
+      0,
+      510
+    ]
+  ],
+  "curves_path": "results\\exp_3_proposed_cnn_lstm_curves.png",
+  "cm_path": "results\\exp_3_proposed_cnn_lstm_cm.png"
+}

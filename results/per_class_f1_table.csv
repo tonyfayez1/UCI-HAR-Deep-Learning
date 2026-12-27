@@ -1,0 +1,5 @@
+Experiment,Walking,Walking Upstairs,Walking Downstairs,Sitting,Standing,Laying
+Exp 1: 1D-CNN Baseline,0.9784,0.9196,0.9249,0.7741,0.8332,1.0
+Exp 2: LSTM Baseline,0.9446,0.915,0.9621,0.8454,0.863,0.9954
+Exp 3: Proposed CNN-LSTM,0.968,0.913,0.9374,0.7775,0.8352,0.9705
+Exp 4: Improved CNN-BiLSTM,0.9805,0.9399,0.9555,0.8044,0.8516,0.9954

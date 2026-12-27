@@ -1,0 +1,68 @@
+{
+  "Experiment": "Exp 4: Improved CNN-BiLSTM",
+  "Params": 135686,
+  "Accuracy": 0.9213,
+  "Precision (Macro)": 0.9241,
+  "Recall (Macro)": 0.9216,
+  "Macro F1": 0.9212,
+  "per_class_f1": {
+    "Walking": 0.9805,
+    "Walking Upstairs": 0.9399,
+    "Walking Downstairs": 0.9555,
+    "Sitting": 0.8044,
+    "Standing": 0.8516,
+    "Laying": 0.9954
+  },
+  "confusion_matrix": [
+    [
+      478,
+      17,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      446,
+      25,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      11,
+      408,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      364,
+      118,
+      5
+    ],
+    [
+      0,
+      0,
+      0,
+      50,
+      482,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      537
+    ]
+  ],
+  "curves_path": "results\\exp_4_improved_cnn_bilstm_curves.png",
+  "cm_path": "results\\exp_4_improved_cnn_bilstm_cm.png"
+}

@@ -1,0 +1,68 @@
+{
+  "Experiment": "Exp 2: LSTM Baseline",
+  "Params": 56518,
+  "Accuracy": 0.9209,
+  "Precision (Macro)": 0.9221,
+  "Recall (Macro)": 0.9212,
+  "Macro F1": 0.9209,
+  "per_class_f1": {
+    "Walking": 0.9446,
+    "Walking Upstairs": 0.915,
+    "Walking Downstairs": 0.9621,
+    "Sitting": 0.8454,
+    "Standing": 0.863,
+    "Laying": 0.9954
+  },
+  "confusion_matrix": [
+    [
+      494,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      31,
+      436,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      18,
+      9,
+      393,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      21,
+      0,
+      410,
+      53,
+      5
+    ],
+    [
+      5,
+      14,
+      0,
+      69,
+      444,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      537
+    ]
+  ],
+  "curves_path": "results\\exp_2_lstm_baseline_curves.png",
+  "cm_path": "results\\exp_2_lstm_baseline_cm.png"
+}
