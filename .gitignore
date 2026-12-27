@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.env
+.ipynb_checkpoints/
+
+# Dataset (local only - downloaded automatically by the notebook)
+data/*
+!data/.gitkeep
+data/UCI HAR Dataset/
+*.zip
+
+# Saved model checkpoints (heavy) - PNG / CSV / JSON results stay trackable
+results/*.keras
+results/*.h5
+results/saved_models/*.h5
+results/saved_models/*.keras
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+data/UCI HAR Dataset/
